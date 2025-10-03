@@ -25,7 +25,7 @@ This project addresses a common challenge in hospital management: optimizing pat
 ### **Interactive Dashboard**
 
 [**View Interactive Dashboard Here**]
-([link-power-bi-kam](https://app.powerbi.com/view?r=eyJrIjoiNDhhZDBmYWEtNmE5YS00ZTYzLTlkMDItNTFhYzliY2E5NmEwIiwidCI6IjM0NjI3ODc0LWVkM2EtNDk3Yy04ZmI5LTE2Y2U3ZTk3NjRmMSIsImMiOjEwfQ%3D%3D)u)
+(https://app.powerbi.com/view?r=eyJrIjoiNDhhZDBmYWEtNmE5YS00ZTYzLTlkMDItNTFhYzliY2E5NmEwIiwidCI6IjM0NjI3ODc0LWVkM2EtNDk3Yy04ZmI5LTE2Y2U3ZTk3NjRmMSIsImMiOjEwfQ%3D%3D)
 
 ---
 
